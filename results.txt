@@ -1,0 +1,40 @@
+1. Profit using averages
+   mean yield = 12.00 t, mean price = 83.33
+   profit at the means      = 260.0
+   profit at the most likely = 220
+
+2. Main run: 10,000 trials, seed 411
+   probability of loss = 0.0396
+   standard error      = 0.002
+   95% CI              = (0.0358, 0.0434)
+   mean profit         = 258.3
+   median profit       = 246.1
+   worst / best        = -154.4 / 881.2
+   5th percentile      = 12.1
+
+3. Sweep: most likely price (seed reset to the same value each time)
+   price_mode   P(loss)    SE
+          60   0.1417   0.0035
+          65   0.0977   0.0030
+          70   0.0709   0.0026
+          75   0.0504   0.0022
+          80   0.0396   0.0020
+          85   0.0321   0.0018
+          90   0.0272   0.0016
+          95   0.0230   0.0015
+         100   0.0197   0.0014
+         105   0.0177   0.0013
+         110   0.0163   0.0013
+
+4. Which input matters most? Move each most-likely value by 10 percent
+   base                      0.0396
+   price 80 -> 88  (+10%)    0.0289   change -0.0107
+   price 80 -> 72  (-10%)    0.0623   change +0.0227
+   yield 12 -> 13.2 (+10%)   0.0305   change -0.0091
+   yield 12 -> 10.8 (-10%)   0.0548   change +0.0152
+
+5. Only 100 trials, 8 different seeds
+   estimates: 0.07, 0.07, 0.01, 0.08, 0.05, 0.03, 0.04, 0.05
+   SE with n=100 would be about 0.0195, CI about (0.0014, 0.0778)
+
+6. Sanity check with 1,000,000 trials (seed 7): P(loss) = 0.0361

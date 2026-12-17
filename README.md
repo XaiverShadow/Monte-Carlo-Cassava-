@@ -1,11 +1,12 @@
  One hectare of cassava: how likely is a loss?
 
-Identification: Student ID: ____23/1581____  Course: __CS GROUP A______  Lab: 2
+Identification:  Name: Edeawe Benedict Student ID: 23/1581 Course: CS GROUP A Code:A067
+Lab: 2
 
  Why these distributions
 I only know a lowest, a most likely and a highest value for yield (8 / 12 / 16 t) and for price (60 / 80 / 110 per tonne), and I have no data series. A triangular distribution uses exactly those three numbers. It never goes past the stated limits, and it puts most of the weight near the most likely value. The price triangle is right-skewed (it can rise 30 above the mode but only fall 20 below), so the average price is 83.3, not 80. I would switch to another distribution if I had real data: for example, an empirical or lognormal distribution fitted to past harvest prices, or a distribution with a fatter left tail if drought years are more common than the triangle allows.
 
-## Result (10,000 trials, seed 2026)
+-Result (10,000 trials, seed 2026)
 - Profit at the average-case figures (12 t at 80): **220**. The simulated mean is **258**, but outcomes range from **-161** to **+856**.
 - Probability of loss: p = 0.0375 (3.75%)
 - Standard error: sqrt(p(1-p)/n) = 0.0019. The second decimal place (≈0.04) is reliable; the third is not quite settled.
